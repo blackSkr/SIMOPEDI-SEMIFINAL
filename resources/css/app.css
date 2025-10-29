@@ -1,0 +1,9 @@
+
+
+/* DaisyUI themes */
+@import "tailwindcss";
+
+* {
+    font-family: "Inter", sans-serif;
+}
+

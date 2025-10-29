@@ -1,0 +1,523 @@
+[
+  {
+    "sensor_id": "SEN-KRM-01",
+    "lokasi": "Sungai Karang Mumus",
+    "koordinat": {"lat": -0.5038096, "lon": 117.1560511},
+    "data": [
+      {"timestamp": "2025-06-09T08:00:00+08:00","ultrasonic":{"jarak_ke_air_cm":62,"ketinggian_sensor_cm":300},"svr":{"kecepatan_aliran_ms":1.64},"turbidity":{"ntu":130},"water_level_cm":238,"debit_m3s":8.2},
+      {"timestamp": "2025-06-09T08:00:02+08:00","ultrasonic":{"jarak_ke_air_cm":61,"ketinggian_sensor_cm":300},"svr":{"kecepatan_aliran_ms":1.67},"turbidity":{"ntu":135},"water_level_cm":239,"debit_m3s":8.35},
+      {"timestamp": "2025-06-09T08:00:04+08:00","ultrasonic":{"jarak_ke_air_cm":60,"ketinggian_sensor_cm":300},"svr":{"kecepatan_aliran_ms":1.70},"turbidity":{"ntu":140},"water_level_cm":240,"debit_m3s":8.5}
+    ]
+  },
+  {
+    "sensor_id": "SEN-LJN-02",
+    "lokasi": "Anak Sungai Loa Janan",
+    "koordinat": {"lat": -0.5946184, "lon": 117.0374612},
+    "data": [
+      {"timestamp": "2025-06-09T08:00:00+08:00","ultrasonic":{"jarak_ke_air_cm":89,"ketinggian_sensor_cm":250},"rain_gauge":{"curah_hujan_mm_per_jam":12},"water_level_cm":161},
+      {"timestamp": "2025-06-09T08:00:02+08:00","ultrasonic":{"jarak_ke_air_cm":88,"ketinggian_sensor_cm":250},"rain_gauge":{"curah_hujan_mm_per_jam":12},"water_level_cm":162},
+      {"timestamp": "2025-06-09T08:00:04+08:00","ultrasonic":{"jarak_ke_air_cm":87,"ketinggian_sensor_cm":250},"rain_gauge":{"curah_hujan_mm_per_jam":13},"water_level_cm":163}
+    ]
+  },
+  {
+    "sensor_id": "SEN-SIR-03",
+    "lokasi": "Lereng Sungai Siring",
+    "koordinat": {"lat": -0.479876, "lon": 117.184029},
+    "data": [
+      {"timestamp": "2025-06-09T08:00:00+08:00","soil_moisture":{"kelembapan_tanah_pct":77},"tilt":{"kemiringan_deg":2.2},"potensi_longsor":false},
+      {"timestamp": "2025-06-09T08:00:02+08:00","soil_moisture":{"kelembapan_tanah_pct":78},"tilt":{"kemiringan_deg":2.2},"potensi_longsor":false},
+      {"timestamp": "2025-06-09T08:00:04+08:00","soil_moisture":{"kelembapan_tanah_pct":79},"tilt":{"kemiringan_deg":2.4},"potensi_longsor":false}
+    ]
+  },
+  {
+    "sensor_id": "SEN-KOT-04",
+    "lokasi": "Samarinda Tengah",
+    "koordinat": {"lat": -0.498112, "lon": 117.143112},
+    "data": [
+      {"timestamp": "2025-06-09T08:00:00+08:00","rain_gauge":{"curah_hujan_mm_per_jam":18},"barometer":{"tekanan_udara_hpa":1008}},
+      {"timestamp": "2025-06-09T08:00:02+08:00","rain_gauge":{"curah_hujan_mm_per_jam":19},"barometer":{"tekanan_udara_hpa":1007}},
+      {"timestamp": "2025-06-09T08:00:04+08:00","rain_gauge":{"curah_hujan_mm_per_jam":20},"barometer":{"tekanan_udara_hpa":1007}}
+    ]
+  },
+  {
+    "sensor_id": "SEN-BLP-05",
+    "lokasi": "Bendungan Benanga Lempake",
+    "koordinat": {"lat": -0.454321, "lon": 117.189876},
+    "data": [
+      {"timestamp": "2025-06-09T08:00:00+08:00","ultrasonic":{"jarak_ke_air_cm":95,"ketinggian_sensor_cm":400},"svr":{"kecepatan_aliran_ms":1.85},"turbidity":{"ntu":210},"water_level_cm":305,"debit_m3s":9.25},
+      {"timestamp": "2025-06-09T08:00:02+08:00","ultrasonic":{"jarak_ke_air_cm":93,"ketinggian_sensor_cm":400},"svr":{"kecepatan_aliran_ms":1.88},"turbidity":{"ntu":220},"water_level_cm":307,"debit_m3s":9.4},
+      {"timestamp": "2025-06-09T08:00:04+08:00","ultrasonic":{"jarak_ke_air_cm":92,"ketinggian_sensor_cm":400},"svr":{"kecepatan_aliran_ms":1.90},"turbidity":{"ntu":225},"water_level_cm":308,"debit_m3s":9.5}
+    ]
+  },
+  {
+    "sensor_id": "SEN-PLR-06",
+    "lokasi": "Perbukitan Palaran",
+    "koordinat": {"lat": -0.635012, "lon": 117.232341},
+    "data": [
+      {"timestamp": "2025-06-09T08:00:00+08:00","soil_moisture":{"kelembapan_tanah_pct":82},"tilt":{"kemiringan_deg":3.4},"potensi_longsor":true},
+      {"timestamp": "2025-06-09T08:00:02+08:00","soil_moisture":{"kelembapan_tanah_pct":83},"tilt":{"kemiringan_deg":3.6},"potensi_longsor":true},
+      {"timestamp": "2025-06-09T08:00:04+08:00","soil_moisture":{"kelembapan_tanah_pct":84},"tilt":{"kemiringan_deg":3.8},"potensi_longsor":true}
+    ]
+  },
+  {
+    "sensor_id": "SEN-SEA-07",
+    "lokasi": "Stasiun Cuaca Samarinda Ilir",
+    "koordinat": {"lat": -0.509441, "lon": 117.174672},
+    "data": [
+      {"timestamp": "2025-06-09T08:00:00+08:00","rain_gauge":{"curah_hujan_mm_per_jam":22},"barometer":{"tekanan_udara_hpa":1006},"svr":{"kecepatan_aliran_ms":1.22},"debit_m3s":6.1},
+      {"timestamp": "2025-06-09T08:00:02+08:00","rain_gauge":{"curah_hujan_mm_per_jam":23},"barometer":{"tekanan_udara_hpa":1005},"svr":{"kecepatan_aliran_ms":1.25},"debit_m3s":6.25},
+      {"timestamp": "2025-06-09T08:00:04+08:00","rain_gauge":{"curah_hujan_mm_per_jam":25},"barometer":{"tekanan_udara_hpa":1005},"svr":{"kecepatan_aliran_ms":1.28},"debit_m3s":6.4}
+    ]
+  },
+  {
+    "sensor_id": "SEN-PRP-08",
+    "lokasi": "Perumahan Pramuka",
+    "koordinat": {"lat": -0.497, "lon": 117.169},
+    "data": [
+      {"timestamp": "2025-06-09T08:00:00+08:00","rain_gauge":{"curah_hujan_mm_per_jam":15},"barometer":{"tekanan_udara_hpa":1009}},
+      {"timestamp": "2025-06-09T08:00:02+08:00","rain_gauge":{"curah_hujan_mm_per_jam":17},"barometer":{"tekanan_udara_hpa":1008}},
+      {"timestamp": "2025-06-09T08:00:04+08:00","rain_gauge":{"curah_hujan_mm_per_jam":18},"barometer":{"tekanan_udara_hpa":1007}}
+    ]
+  },
+  {
+    "sensor_id": "SEN-MHB-09",
+    "lokasi": "Muara Hulu Mahakam",
+    "koordinat": {"lat": -0.529, "lon": 117.195},
+    "data": [
+      {"timestamp": "2025-06-09T08:00:00+08:00","ultrasonic":{"jarak_ke_air_cm":120,"ketinggian_sensor_cm":450},"svr":{"kecepatan_aliran_ms":2.1},"turbidity":{"ntu":240},"water_level_cm":330,"debit_m3s":10.5},
+      {"timestamp": "2025-06-09T08:00:02+08:00","ultrasonic":{"jarak_ke_air_cm":118,"ketinggian_sensor_cm":450},"svr":{"kecepatan_aliran_ms":2.2},"turbidity":{"ntu":250},"water_level_cm":332,"debit_m3s":11.0},
+      {"timestamp": "2025-06-09T08:00:04+08:00","ultrasonic":{"jarak_ke_air_cm":117,"ketinggian_sensor_cm":450},"svr":{"kecepatan_aliran_ms":2.25},"turbidity":{"ntu":255},"water_level_cm":333,"debit_m3s":11.25}
+    ]
+  },
+  {
+    "sensor_id": "SEN-TNG-10",
+    "lokasi": "Tenggarong Ulu",
+    "koordinat": {"lat": -0.398, "lon": 117.137},
+    "data": [
+      {"timestamp": "2025-06-09T08:00:00+08:00","soil_moisture":{"kelembapan_tanah_pct":74},"tilt":{"kemiringan_deg":2.9},"potensi_longsor":false},
+      {"timestamp": "2025-06-09T08:00:02+08:00","soil_moisture":{"kelembapan_tanah_pct":76},"tilt":{"kemiringan_deg":3.1},"potensi_longsor":false},
+      {"timestamp": "2025-06-09T08:00:04+08:00","soil_moisture":{"kelembapan_tanah_pct":78},"tilt":{"kemiringan_deg":3.2},"potensi_longsor":false}
+    ]
+  },
+  {
+    "sensor_id": "SEN-SMP-11",
+    "lokasi": "Simpang Pasir",
+    "koordinat": {"lat": -0.518, "lon": 117.234},
+    "data": [
+      {"timestamp": "2025-06-09T08:00:00+08:00","rain_gauge":{"curah_hujan_mm_per_jam":25},"barometer":{"tekanan_udara_hpa":1004},"turbidity":{"ntu":150}},
+      {"timestamp": "2025-06-09T08:00:02+08:00","rain_gauge":{"curah_hujan_mm_per_jam":27},"barometer":{"tekanan_udara_hpa":1003},"turbidity":{"ntu":160}},
+      {"timestamp": "2025-06-09T08:00:04+08:00","rain_gauge":{"curah_hujan_mm_per_jam":28},"barometer":{"tekanan_udara_hpa":1002},"turbidity":{"ntu":165}}
+    ]
+  },
+  {
+    "sensor_id": "SEN-LPR-12",
+    "lokasi": "Lempake Permai",
+    "koordinat": {"lat": -0.475, "lon": 117.198},
+    "data": [
+      {"timestamp": "2025-06-09T08:00:00+08:00","soil_moisture":{"kelembapan_tanah_pct":85},"tilt":{"kemiringan_deg":3.7},"potensi_longsor":true},
+      {"timestamp": "2025-06-09T08:00:02+08:00","soil_moisture":{"kelembapan_tanah_pct":86},"tilt":{"kemiringan_deg":3.9},"potensi_longsor":true},
+      {"timestamp": "2025-06-09T08:00:04+08:00","soil_moisture":{"kelembapan_tanah_pct":87},"tilt":{"kemiringan_deg":4.0},"potensi_longsor":true}
+    ]
+  },
+  {
+    "sensor_id": "SEN-KRM-13",
+    "lokasi": "Sungai Karang Mumus Hilir",
+    "koordinat": {"lat": -0.500, "lon": 117.150},
+    "data": [
+      {"timestamp": "2025-06-09T08:00:00+08:00","ultrasonic":{"jarak_ke_air_cm":65,"ketinggian_sensor_cm":310},"svr":{"kecepatan_aliran_ms":1.60},"turbidity":{"ntu":125},"water_level_cm":245,"debit_m3s":8.0},
+      {"timestamp": "2025-06-09T08:00:02+08:00","ultrasonic":{"jarak_ke_air_cm":64,"ketinggian_sensor_cm":310},"svr":{"kecepatan_aliran_ms":1.62},"turbidity":{"ntu":128},"water_level_cm":246,"debit_m3s":8.1},
+      {"timestamp": "2025-06-09T08:00:04+08:00","ultrasonic":{"jarak_ke_air_cm":63,"ketinggian_sensor_cm":310},"svr":{"kecepatan_aliran_ms":1.63},"turbidity":{"ntu":130},"water_level_cm":247,"debit_m3s":8.2}
+    ]
+  },
+  {
+    "sensor_id": "SEN-LJN-14",
+    "lokasi": "Anak Sungai Loa Janan Hulu",
+    "koordinat": {"lat": -0.570, "lon": 117.205},
+    "data": [
+      {"timestamp": "2025-06-09T08:00:00+08:00","ultrasonic":{"jarak_ke_air_cm":85,"ketinggian_sensor_cm":260},"rain_gauge":{"curah_hujan_mm_per_jam":11},"water_level_cm":165},
+      {"timestamp": "2025-06-09T08:00:02+08:00","ultrasonic":{"jarak_ke_air_cm":84,"ketinggian_sensor_cm":260},"rain_gauge":{"curah_hujan_mm_per_jam":12},"water_level_cm":166},
+      {"timestamp": "2025-06-09T08:00:04+08:00","ultrasonic":{"jarak_ke_air_cm":83,"ketinggian_sensor_cm":260},"rain_gauge":{"curah_hujan_mm_per_jam":13},"water_level_cm":167}
+    ]
+  },
+  {
+    "sensor_id": "SEN-SIR-15",
+    "lokasi": "Lereng Sungai Siring Selatan",
+    "koordinat": {"lat": -0.485, "lon": 117.180},
+    "data": [
+      {"timestamp": "2025-06-09T08:00:00+08:00","soil_moisture":{"kelembapan_tanah_pct":75},"tilt":{"kemiringan_deg":2.5},"potensi_longsor":false},
+      {"timestamp": "2025-06-09T08:00:02+08:00","soil_moisture":{"kelembapan_tanah_pct":76},"tilt":{"kemiringan_deg":2.6},"potensi_longsor":false},
+      {"timestamp": "2025-06-09T08:00:04+08:00","soil_moisture":{"kelembapan_tanah_pct":77},"tilt":{"kemiringan_deg":2.7},"potensi_longsor":false}
+    ]
+  },
+  {
+    "sensor_id": "SEN-KOT-16",
+    "lokasi": "Samarinda Utara",
+    "koordinat": {"lat": -0.490, "lon": 117.140},
+    "data": [
+      {"timestamp": "2025-06-09T08:00:00+08:00","rain_gauge":{"curah_hujan_mm_per_jam":14},"barometer":{"tekanan_udara_hpa":1010}},
+      {"timestamp": "2025-06-09T08:00:02+08:00","rain_gauge":{"curah_hujan_mm_per_jam":15},"barometer":{"tekanan_udara_hpa":1009}},
+      {"timestamp": "2025-06-09T08:00:04+08:00","rain_gauge":{"curah_hujan_mm_per_jam":16},"barometer":{"tekanan_udara_hpa":1008}}
+    ]
+  },
+  {
+    "sensor_id": "SEN-BLP-17",
+    "lokasi": "Bendungan Lempake Hilir",
+    "koordinat": {"lat": -0.455, "lon": 117.190},
+    "data": [
+      {"timestamp": "2025-06-09T08:00:00+08:00","ultrasonic":{"jarak_ke_air_cm":90,"ketinggian_sensor_cm":410},"svr":{"kecepatan_aliran_ms":1.80},"turbidity":{"ntu":200},"water_level_cm":310,"debit_m3s":9.0},
+      {"timestamp": "2025-06-09T08:00:02+08:00","ultrasonic":{"jarak_ke_air_cm":89,"ketinggian_sensor_cm":410},"svr":{"kecepatan_aliran_ms":1.82},"turbidity":{"ntu":205},"water_level_cm":311,"debit_m3s":9.1},
+      {"timestamp": "2025-06-09T08:00:04+08:00","ultrasonic":{"jarak_ke_air_cm":88,"ketinggian_sensor_cm":410},"svr":{"kecepatan_aliran_ms":1.83},"turbidity":{"ntu":210},"water_level_cm":312,"debit_m3s":9.2}
+    ]
+  },
+  {
+    "sensor_id": "SEN-PLR-18",
+    "lokasi": "Perbukitan Palaran Barat",
+    "koordinat": {"lat": -0.640, "lon": 117.230},
+    "data": [
+      {"timestamp": "2025-06-09T08:00:00+08:00","soil_moisture":{"kelembapan_tanah_pct":80},"tilt":{"kemiringan_deg":3.5},"potensi_longsor":true},
+      {"timestamp": "2025-06-09T08:00:02+08:00","soil_moisture":{"kelembapan_tanah_pct":81},"tilt":{"kemiringan_deg":3.7},"potensi_longsor":true},
+      {"timestamp": "2025-06-09T08:00:04+08:00","soil_moisture":{"kelembapan_tanah_pct":82},"tilt":{"kemiringan_deg":3.9},"potensi_longsor":true}
+    ]
+  },
+  {
+    "sensor_id": "SEN-SEA-19",
+    "lokasi": "Stasiun Cuaca Samarinda Timur",
+    "koordinat": {"lat": -0.510, "lon": 117.180},
+    "data": [
+      {"timestamp": "2025-06-09T08:00:00+08:00","rain_gauge":{"curah_hujan_mm_per_jam":20},"barometer":{"tekanan_udara_hpa":1007},"svr":{"kecepatan_aliran_ms":1.20},"debit_m3s":6.0},
+      {"timestamp": "2025-06-09T08:00:02+08:00","rain_gauge":{"curah_hujan_mm_per_jam":21},"barometer":{"tekanan_udara_hpa":1006},"svr":{"kecepatan_aliran_ms":1.22},"debit_m3s":6.1},
+      {"timestamp": "2025-06-09T08:00:04+08:00","rain_gauge":{"curah_hujan_mm_per_jam":22},"barometer":{"tekanan_udara_hpa":1005},"svr":{"kecepatan_aliran_ms":1.25},"debit_m3s":6.2}
+    ]
+  },
+  {
+    "sensor_id": "SEN-PRP-20",
+    "lokasi": "Perumahan Pramuka Selatan",
+    "koordinat": {"lat": -0.500, "lon": 117.165},
+    "data": [
+      {"timestamp": "2025-06-09T08:00:00+08:00","rain_gauge":{"curah_hujan_mm_per_jam":16},"barometer":{"tekanan_udara_hpa":1010}},
+      {"timestamp": "2025-06-09T08:00:02+08:00","rain_gauge":{"curah_hujan_mm_per_jam":17},"barometer":{"tekanan_udara_hpa":1009}},
+      {"timestamp": "2025-06-09T08:00:04+08:00","rain_gauge":{"curah_hujan_mm_per_jam":18},"barometer":{"tekanan_udara_hpa":1008}}
+    ]
+  },
+  {
+    "sensor_id": "SEN-MHB-21",
+    "lokasi": "Muara Hilir Mahakam",
+    "koordinat": {"lat": -0.532, "lon": 117.198},
+    "data": [
+      {"timestamp": "2025-06-09T08:00:00+08:00","ultrasonic":{"jarak_ke_air_cm":118,"ketinggian_sensor_cm":455},"svr":{"kecepatan_aliran_ms":2.0},"turbidity":{"ntu":235},"water_level_cm":335,"debit_m3s":10.2},
+      {"timestamp": "2025-06-09T08:00:02+08:00","ultrasonic":{"jarak_ke_air_cm":117,"ketinggian_sensor_cm":455},"svr":{"kecepatan_aliran_ms":2.05},"turbidity":{"ntu":240},"water_level_cm":336,"debit_m3s":10.4},
+      {"timestamp": "2025-06-09T08:00:04+08:00","ultrasonic":{"jarak_ke_air_cm":116,"ketinggian_sensor_cm":455},"svr":{"kecepatan_aliran_ms":2.1},"turbidity":{"ntu":245},"water_level_cm":337,"debit_m3s":10.6}
+    ]
+  },
+  {
+    "sensor_id": "SEN-TNG-22",
+    "lokasi": "Tenggarong Hulu",
+    "koordinat": {"lat": -0.395, "lon": 117.135},
+    "data": [
+      {"timestamp": "2025-06-09T08:00:00+08:00","soil_moisture":{"kelembapan_tanah_pct":72},"tilt":{"kemiringan_deg":2.8},"potensi_longsor":false},
+      {"timestamp": "2025-06-09T08:00:02+08:00","soil_moisture":{"kelembapan_tanah_pct":73},"tilt":{"kemiringan_deg":2.9},"potensi_longsor":false},
+      {"timestamp": "2025-06-09T08:00:04+08:00","soil_moisture":{"kelembapan_tanah_pct":74},"tilt":{"kemiringan_deg":3.0},"potensi_longsor":false}
+    ]
+  },
+  {
+    "sensor_id": "SEN-SMP-23",
+    "lokasi": "Simpang Pasir Barat",
+    "koordinat": {"lat": -0.520, "lon": 117.230},
+    "data": [
+      {"timestamp": "2025-06-09T08:00:00+08:00","rain_gauge":{"curah_hujan_mm_per_jam":23},"barometer":{"tekanan_udara_hpa":1003},"turbidity":{"ntu":155}},
+      {"timestamp": "2025-06-09T08:00:02+08:00","rain_gauge":{"curah_hujan_mm_per_jam":24},"barometer":{"tekanan_udara_hpa":1002},"turbidity":{"ntu":160}},
+      {"timestamp": "2025-06-09T08:00:04+08:00","rain_gauge":{"curah_hujan_mm_per_jam":25},"barometer":{"tekanan_udara_hpa":1001},"turbidity":{"ntu":165}}
+    ]
+  },
+  {
+    "sensor_id": "SEN-LPR-24",
+    "lokasi": "Lempake Permai Timur",
+    "koordinat": {"lat": -0.478, "lon": 117.200},
+    "data": [
+      {"timestamp": "2025-06-09T08:00:00+08:00","soil_moisture":{"kelembapan_tanah_pct":88},"tilt":{"kemiringan_deg":4.1},"potensi_longsor":true},
+      {"timestamp": "2025-06-09T08:00:02+08:00","soil_moisture":{"kelembapan_tanah_pct":89},"tilt":{"kemiringan_deg":4.2},"potensi_longsor":true},
+      {"timestamp": "2025-06-09T08:00:04+08:00","soil_moisture":{"kelembapan_tanah_pct":90},"tilt":{"kemiringan_deg":4.3},"potensi_longsor":true}
+    ]
+  },
+  {
+    "sensor_id": "SEN-KRM-25",
+    "lokasi": "Sungai Karang Mumus Tengah",
+    "koordinat": {"lat": -0.496, "lon": 117.155},
+    "data": [
+      {"timestamp": "2025-06-09T08:00:00+08:00","ultrasonic":{"jarak_ke_air_cm":63,"ketinggian_sensor_cm":305},"svr":{"kecepatan_aliran_ms":1.65},"turbidity":{"ntu":128},"water_level_cm":242,"debit_m3s":8.1},
+      {"timestamp": "2025-06-09T08:00:02+08:00","ultrasonic":{"jarak_ke_air_cm":62,"ketinggian_sensor_cm":305},"svr":{"kecepatan_aliran_ms":1.67},"turbidity":{"ntu":130},"water_level_cm":243,"debit_m3s":8.2},
+      {"timestamp": "2025-06-09T08:00:04+08:00","ultrasonic":{"jarak_ke_air_cm":61,"ketinggian_sensor_cm":305},"svr":{"kecepatan_aliran_ms":1.69},"turbidity":{"ntu":132},"water_level_cm":244,"debit_m3s":8.3}
+    ]
+  },
+  {
+    "sensor_id": "SEN-LJN-26",
+    "lokasi": "Anak Sungai Loa Janan Tengah",
+    "koordinat": {"lat": -0.565, "lon": 117.208},
+    "data": [
+      {"timestamp": "2025-06-09T08:00:00+08:00","ultrasonic":{"jarak_ke_air_cm":82,"ketinggian_sensor_cm":265},"rain_gauge":{"curah_hujan_mm_per_jam":12},"water_level_cm":168},
+      {"timestamp": "2025-06-09T08:00:02+08:00","ultrasonic":{"jarak_ke_air_cm":81,"ketinggian_sensor_cm":265},"rain_gauge":{"curah_hujan_mm_per_jam":13},"water_level_cm":169},
+      {"timestamp": "2025-06-09T08:00:04+08:00","ultrasonic":{"jarak_ke_air_cm":80,"ketinggian_sensor_cm":265},"rain_gauge":{"curah_hujan_mm_per_jam":13},"water_level_cm":170}
+    ]
+  },
+  {
+    "sensor_id": "SEN-SMR-27",
+    "lokasi": "Samarinda Seberang 1",
+    "koordinat": {"lat": -0.502, "lon": 117.156},
+    "data": [
+      {"timestamp":"2025-10-15T08:00:00+08:00","ultrasonic":{"jarak_ke_air_cm":75,"ketinggian_sensor_cm":300},"water_level_cm":225},
+      {"timestamp":"2025-10-15T08:00:02+08:00","ultrasonic":{"jarak_ke_air_cm":74,"ketinggian_sensor_cm":300},"water_level_cm":226},
+      {"timestamp":"2025-10-15T08:00:04+08:00","ultrasonic":{"jarak_ke_air_cm":73,"ketinggian_sensor_cm":300},"water_level_cm":227}
+    ]
+  },
+  {
+    "sensor_id": "SEN-SMR-28",
+    "lokasi": "Samarinda Seberang 2",
+    "koordinat": {"lat": -0.504, "lon": 117.159},
+    "data": [
+      {"timestamp":"2025-10-15T08:00:00+08:00","rain_gauge":{"curah_hujan_mm_per_jam":8}},
+      {"timestamp":"2025-10-15T08:00:02+08:00","rain_gauge":{"curah_hujan_mm_per_jam":9}},
+      {"timestamp":"2025-10-15T08:00:04+08:00","rain_gauge":{"curah_hujan_mm_per_jam":10}}
+    ]
+  },
+  {
+    "sensor_id": "SEN-SMR-29",
+    "lokasi": "Samarinda Ilir Timur",
+    "koordinat": {"lat": -0.510, "lon": 117.165},
+    "data": [
+      {"timestamp":"2025-10-15T08:00:00+08:00","soil_moisture":{"kelembapan_tanah_pct":70},"tilt":{"kemiringan_deg":2.0},"potensi_longsor":false},
+      {"timestamp":"2025-10-15T08:00:02+08:00","soil_moisture":{"kelembapan_tanah_pct":71},"tilt":{"kemiringan_deg":2.2},"potensi_longsor":false},
+      {"timestamp":"2025-10-15T08:00:04+08:00","soil_moisture":{"kelembapan_tanah_pct":72},"tilt":{"kemiringan_deg":2.4},"potensi_longsor":false}
+    ]
+  },
+  {
+    "sensor_id": "SEN-SMR-30",
+    "lokasi": "Samarinda Ilir Barat",
+    "koordinat": {"lat": -0.507, "lon": 117.162},
+    "data": [
+      {"timestamp":"2025-10-15T08:00:00+08:00","rain_gauge":{"curah_hujan_mm_per_jam":12},"barometer":{"tekanan_udara_hpa":1005}},
+      {"timestamp":"2025-10-15T08:00:02+08:00","rain_gauge":{"curah_hujan_mm_per_jam":13},"barometer":{"tekanan_udara_hpa":1004}},
+      {"timestamp":"2025-10-15T08:00:04+08:00","rain_gauge":{"curah_hujan_mm_per_jam":14},"barometer":{"tekanan_udara_hpa":1003}}
+    ]
+  },
+  {
+    "sensor_id": "SEN-SMR-31",
+    "lokasi": "Samarinda Tengah 1",
+    "koordinat": {"lat": -0.500, "lon": 117.160},
+    "data": [
+      {"timestamp":"2025-10-15T08:00:00+08:00","ultrasonic":{"jarak_ke_air_cm":80,"ketinggian_sensor_cm":320},"water_level_cm":240},
+      {"timestamp":"2025-10-15T08:00:02+08:00","ultrasonic":{"jarak_ke_air_cm":79,"ketinggian_sensor_cm":320},"water_level_cm":241},
+      {"timestamp":"2025-10-15T08:00:04+08:00","ultrasonic":{"jarak_ke_air_cm":78,"ketinggian_sensor_cm":320},"water_level_cm":242}
+    ]
+  },
+  {
+    "sensor_id": "SEN-SMR-32",
+    "lokasi": "Samarinda Tengah 2",
+    "koordinat": {"lat": -0.498, "lon": 117.158},
+    "data": [
+      {"timestamp":"2025-10-15T08:00:00+08:00","soil_moisture":{"kelembapan_tanah_pct":68},"tilt":{"kemiringan_deg":1.8},"potensi_longsor":false},
+      {"timestamp":"2025-10-15T08:00:02+08:00","soil_moisture":{"kelembapan_tanah_pct":69},"tilt":{"kemiringan_deg":2.0},"potensi_longsor":false},
+      {"timestamp":"2025-10-15T08:00:04+08:00","soil_moisture":{"kelembapan_tanah_pct":70},"tilt":{"kemiringan_deg":2.2},"potensi_longsor":false}
+    ]
+  },
+  {
+    "sensor_id": "SEN-SMR-33",
+    "lokasi": "Samarinda Selatan 1",
+    "koordinat": {"lat": -0.515, "lon": 117.170},
+    "data": [
+      {"timestamp":"2025-10-15T08:00:00+08:00","rain_gauge":{"curah_hujan_mm_per_jam":10},"barometer":{"tekanan_udara_hpa":1006}},
+      {"timestamp":"2025-10-15T08:00:02+08:00","rain_gauge":{"curah_hujan_mm_per_jam":11},"barometer":{"tekanan_udara_hpa":1005}},
+      {"timestamp":"2025-10-15T08:00:04+08:00","rain_gauge":{"curah_hujan_mm_per_jam":12},"barometer":{"tekanan_udara_hpa":1004}}
+    ]
+  },
+  {
+    "sensor_id": "SEN-SMR-34",
+    "lokasi": "Samarinda Selatan 2",
+    "koordinat": {"lat": -0.518, "lon": 117.172},
+    "data": [
+      {"timestamp":"2025-10-15T08:00:00+08:00","ultrasonic":{"jarak_ke_air_cm":85,"ketinggian_sensor_cm":330},"water_level_cm":245},
+      {"timestamp":"2025-10-15T08:00:02+08:00","ultrasonic":{"jarak_ke_air_cm":84,"ketinggian_sensor_cm":330},"water_level_cm":246},
+      {"timestamp":"2025-10-15T08:00:04+08:00","ultrasonic":{"jarak_ke_air_cm":83,"ketinggian_sensor_cm":330},"water_level_cm":247}
+    ]
+  },
+  {
+    "sensor_id": "SEN-SMR-35",
+    "lokasi": "Samarinda Utara 1",
+    "koordinat": {"lat": -0.490, "lon": 117.175},
+    "data": [
+      {"timestamp":"2025-10-15T08:00:00+08:00","soil_moisture":{"kelembapan_tanah_pct":75},"tilt":{"kemiringan_deg":2.5},"potensi_longsor":false},
+      {"timestamp":"2025-10-15T08:00:02+08:00","soil_moisture":{"kelembapan_tanah_pct":76},"tilt":{"kemiringan_deg":2.7},"potensi_longsor":false},
+      {"timestamp":"2025-10-15T08:00:04+08:00","soil_moisture":{"kelembapan_tanah_pct":77},"tilt":{"kemiringan_deg":2.8},"potensi_longsor":false}
+    ]
+  },
+  {
+    "sensor_id": "SEN-SMR-36",
+    "lokasi": "Samarinda Utara 2",
+    "koordinat": {"lat": -0.492, "lon": 117.178},
+    "data": [
+      {"timestamp":"2025-10-15T08:00:00+08:00","rain_gauge":{"curah_hujan_mm_per_jam":9},"barometer":{"tekanan_udara_hpa":1007}},
+      {"timestamp":"2025-10-15T08:00:02+08:00","rain_gauge":{"curah_hujan_mm_per_jam":10},"barometer":{"tekanan_udara_hpa":1006}},
+      {"timestamp":"2025-10-15T08:00:04+08:00","rain_gauge":{"curah_hujan_mm_per_jam":11},"barometer":{"tekanan_udara_hpa":1005}}
+    ]
+  },
+    {
+    "sensor_id": "SEN-SMR-37",
+    "lokasi": "Lok Bahu - Air 1 (Sungai Mahakam Dekat Jembatan)",
+    "koordinat": {"lat": -0.5695, "lon": 117.1130},
+    "data": [
+      {"timestamp":"2025-10-15T08:00:00+08:00","ultrasonic":{"jarak_ke_air_cm":70,"ketinggian_sensor_cm":350},"water_level_cm":280}
+    ]
+  },
+  {
+    "sensor_id": "SEN-SMR-38",
+    "lokasi": "Loa Bakung - Air 1 (Anak Sungai Dekat Permukiman)",
+    "koordinat": {"lat": -0.5280, "lon": 117.1355},
+    "data": [
+      {"timestamp":"2025-10-15T08:00:00+08:00","ultrasonic":{"jarak_ke_air_cm":95,"ketinggian_sensor_cm":320},"water_level_cm":225}
+    ]
+  },
+  {
+    "sensor_id": "SEN-SMR-39",
+    "lokasi": "Ringroad - Air 1 (Saluran Drainase Utama A. Yani)",
+    "koordinat": {"lat": -0.4985, "lon": 117.1405},
+    "data": [
+      {"timestamp":"2025-10-15T08:00:00+08:00","ultrasonic":{"jarak_ke_air_cm":80,"ketinggian_sensor_cm":310},"water_level_cm":230}
+    ]
+  },
+  {
+    "sensor_id": "SEN-SMR-40",
+    "lokasi": "Sungai Kunjang - Air 1 (Sungai Kunjang Hilir)",
+    "koordinat": {"lat": -0.4850, "lon": 117.1265},
+    "data": [
+      {"timestamp":"2025-10-15T08:00:00+08:00","ultrasonic":{"jarak_ke_air_cm":65,"ketinggian_sensor_cm":340},"water_level_cm":275}
+    ]
+  },
+  {
+    "sensor_id": "SEN-SMR-41",
+    "lokasi": "Gunung Keluar - Longsor 1 (Bukit Utara Kelurahan)",
+    "koordinat": {"lat": -0.4700, "lon": 117.1550},
+    "data": [
+      {"timestamp":"2025-10-15T08:00:00+08:00","soil_moisture":{"kelembapan_tanah_pct":80},"tilt":{"kemiringan_deg":3.5},"potensi_longsor":false}
+    ]
+  },
+  {
+    "sensor_id": "SEN-SMR-42",
+    "lokasi": "Gunung Keluar - Longsor 2 (Area Kelerengan Padat)",
+    "koordinat": {"lat": -0.4735, "lon": 117.1585},
+    "data": [
+      {"timestamp":"2025-10-15T08:00:00+08:00","soil_moisture":{"kelembapan_tanah_pct":70},"tilt":{"kemiringan_deg":2.8},"potensi_longsor":false}
+    ]
+  },
+  {
+    "sensor_id": "SEN-SMR-43",
+    "lokasi": "Gunung Keluar - Longsor 3 (Dekat Jalan Berbukit)",
+    "koordinat": {"lat": -0.4710, "lon": 117.1520},
+    "data": [
+      {"timestamp":"2025-10-15T08:00:00+08:00","soil_moisture":{"kelembapan_tanah_pct":85},"tilt":{"kemiringan_deg":4.1},"potensi_longsor":true}
+    ]
+  },
+  {
+    "sensor_id": "SEN-SMR-44",
+    "lokasi": "Lok Bahu - Longsor 1 (Kelerengan Dekat Jln. Cipto Mangunkusumo)",
+    "koordinat": {"lat": -0.5580, "lon": 117.1105},
+    "data": [
+      {"timestamp":"2025-10-15T08:00:00+08:00","soil_moisture":{"kelembapan_tanah_pct":65},"tilt":{"kemiringan_deg":1.5},"potensi_longsor":false}
+    ]
+  },
+  {
+    "sensor_id": "SEN-SMR-45",
+    "lokasi": "Lok Bahu - Longsor 2 (Tebing Bekas Tambang)",
+    "koordinat": {"lat": -0.5650, "lon": 117.1180},
+    "data": [
+      {"timestamp":"2025-10-15T08:00:00+08:00","soil_moisture":{"kelembapan_tanah_pct":78},"tilt":{"kemiringan_deg":3.1},"potensi_longsor":false}
+    ]
+  },
+  {
+    "sensor_id": "SEN-SMR-46",
+    "lokasi": "Ringroad - Longsor 1 (Bukit dekat Jln. DI Pandjaitan)",
+    "koordinat": {"lat": -0.4855, "lon": 117.1430},
+    "data": [
+      {"timestamp":"2025-10-15T08:00:00+08:00","soil_moisture":{"kelembapan_tanah_pct":72},"tilt":{"kemiringan_deg":2.2},"potensi_longsor":false}
+    ]
+  },
+  {
+    "sensor_id": "SEN-SMR-47",
+    "lokasi": "Ringroad - Longsor 2 (Area Tanjakan Ringroad 1)",
+    "koordinat": {"lat": -0.5015, "lon": 117.1350},
+    "data": [
+      {"timestamp":"2025-10-15T08:00:00+08:00","soil_moisture":{"kelembapan_tanah_pct":75},"tilt":{"kemiringan_deg":2.8},"potensi_longsor":false}
+    ]
+  },
+  {
+    "sensor_id": "SEN-SMR-48",
+    "lokasi": "Ringroad - Longsor 3 (Bukit Lahan Kosong)",
+    "koordinat": {"lat": -0.5080, "lon": 117.1290},
+    "data": [
+      {"timestamp":"2025-10-15T08:00:00+08:00","soil_moisture":{"kelembapan_tanah_pct":88},"tilt":{"kemiringan_deg":3.9},"potensi_longsor":true}
+    ]
+  },
+  {
+    "sensor_id": "SEN-SMR-49",
+    "lokasi": "Gunung Keluar - Longsor 4 (Pinggir Hutan Kota)",
+    "koordinat": {"lat": -0.4680, "lon": 117.1500},
+    "data": [
+      {"timestamp":"2025-10-15T08:00:00+08:00","soil_moisture":{"kelembapan_tanah_pct":68},"tilt":{"kemiringan_deg":2.0},"potensi_longsor":false}
+    ]
+  },
+  {
+    "sensor_id": "SEN-SMR-50",
+    "lokasi": "Gunung Keluar - Longsor 5 (Area Perbukitan Barat)",
+    "koordinat": {"lat": -0.4750, "lon": 117.1610},
+    "data": [
+      {"timestamp":"2025-10-15T08:00:00+08:00","soil_moisture":{"kelembapan_tanah_pct":77},"tilt":{"kemiringan_deg":3.3},"potensi_longsor":false}
+    ]
+  },
+  {
+    "sensor_id": "SEN-SMR-51",
+    "lokasi": "Loa Bakung - Cuaca 1 (Dekat Jln. Kurnia Makmur)",
+    "koordinat": {"lat": -0.5345, "lon": 117.1370},
+    "data": [
+      {"timestamp":"2025-10-15T08:00:00+08:00","rain_gauge":{"curah_hujan_mm_per_jam":3},"barometer":{"tekanan_udara_hpa":1010}}
+    ]
+  },
+  {
+    "sensor_id": "SEN-SMR-52",
+    "lokasi": "Sungai Kunjang - Cuaca 1 (Area Jln. Rapak Indah)",
+    "koordinat": {"lat": -0.4820, "lon": 117.1290},
+    "data": [
+      {"timestamp":"2025-10-15T08:00:00+08:00","rain_gauge":{"curah_hujan_mm_per_jam":8},"barometer":{"tekanan_udara_hpa":1006}}
+    ]
+  },
+  {
+    "sensor_id": "SEN-SMR-53",
+    "lokasi": "Ringroad - Cuaca 1 (Simpang 3 Ringroad 1)",
+    "koordinat": {"lat": -0.4950, "lon": 117.1450},
+    "data": [
+      {"timestamp":"2025-10-15T08:00:00+08:00","rain_gauge":{"curah_hujan_mm_per_jam":4},"barometer":{"tekanan_udara_hpa":1008}}
+    ]
+  },
+  {
+    "sensor_id": "SEN-SMR-54",
+    "lokasi": "Loa Bakung - Cuaca 2 (Dekat Stadion Palaran)",
+    "koordinat": {"lat": -0.5500, "lon": 117.1520},
+    "data": [
+      {"timestamp":"2025-10-15T08:00:00+08:00","rain_gauge":{"curah_hujan_mm_per_jam":5},"barometer":{"tekanan_udara_hpa":1009}}
+    ]
+  },
+  {
+    "sensor_id": "SEN-SMR-55",
+    "lokasi": "Sungai Kunjang - Cuaca 2 (Dekat Perumahan)",
+    "koordinat": {"lat": -0.4900, "lon": 117.1320},
+    "data": [
+      {"timestamp":"2025-10-15T08:00:00+08:00","rain_gauge":{"curah_hujan_mm_per_jam":12},"barometer":{"tekanan_udara_hpa":1004}}
+    ]
+  },
+  {
+    "sensor_id": "SEN-SMR-56",
+    "lokasi": "Ringroad - Cuaca 2 (Dekat Perempatan)",
+    "koordinat": {"lat": -0.5050, "lon": 117.1380},
+    "data": [
+      {"timestamp":"2025-10-15T08:00:00+08:00","rain_gauge":{"curah_hujan_mm_per_jam":7},"barometer":{"tekanan_udara_hpa":1005}}
+    ]
+  }
+
+]

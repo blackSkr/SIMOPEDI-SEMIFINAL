@@ -1,0 +1,10 @@
+import './bootstrap';
+import 'jquery';
+import 'alpinejs';
+import 'leaflet/dist/leaflet.css';
+import 'leaflet';
+import 'bootstrap-icons/font/bootstrap-icons.css';
+import 'chart.js';
+import 'chartjs-plugin-streaming';
+import 'chartjs-adapter-luxon';
+import 'daisyui';

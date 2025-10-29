@@ -1,0 +1,122 @@
+[
+  {
+    "id_sensor": "SEN-KRM-01",
+    "timestamp": "2025-10-13T14:10:11.851Z",
+    "ketinggian_air": 242.28,
+    "curah_hujan": 2.42,
+    "kecepatan_aliran": 1.65,
+    "status_baterai": 92.33,
+    "koordinat_lat": -0.494023,
+    "koordinat_lon": 117.148323
+  },
+  {
+    "id_sensor": "SEN-LJN-02",
+    "timestamp": "2025-10-13T14:10:11.851Z",
+    "ketinggian_air": 162.46,
+    "curah_hujan": 12.09,
+    "kecepatan_aliran": 1.7,
+    "status_baterai": 85.97,
+    "koordinat_lat": -0.563211,
+    "koordinat_lon": 117.203101
+  },
+  {
+    "id_sensor": "SEN-SIR-03",
+    "timestamp": "2025-10-13T14:10:11.851Z",
+    "ketinggian_air": 221.35,
+    "curah_hujan": 18.07,
+    "kecepatan_aliran": 0.94,
+    "status_baterai": 89.76,
+    "koordinat_lat": -0.479876,
+    "koordinat_lon": 117.184029
+  },
+  {
+    "id_sensor": "SEN-KOT-04",
+    "timestamp": "2025-10-13T14:10:11.851Z",
+    "ketinggian_air": 294.18,
+    "curah_hujan": 18.78,
+    "kecepatan_aliran": 0.58,
+    "status_baterai": 94.74,
+    "koordinat_lat": -0.498112,
+    "koordinat_lon": 117.143112
+  },
+  {
+    "id_sensor": "SEN-BLP-05",
+    "timestamp": "2025-10-13T14:10:11.851Z",
+    "ketinggian_air": 308.17,
+    "curah_hujan": 5.47,
+    "kecepatan_aliran": 1.93,
+    "status_baterai": 85.81,
+    "koordinat_lat": -0.454321,
+    "koordinat_lon": 117.189876
+  },
+  {
+    "id_sensor": "SEN-PLR-06",
+    "timestamp": "2025-10-13T14:10:11.851Z",
+    "ketinggian_air": 302.07,
+    "curah_hujan": 15.1,
+    "kecepatan_aliran": 1.67,
+    "status_baterai": 81.92,
+    "koordinat_lat": -0.635012,
+    "koordinat_lon": 117.232341
+  },
+  {
+    "id_sensor": "SEN-SEA-07",
+    "timestamp": "2025-10-13T14:10:11.851Z",
+    "ketinggian_air": 118.93,
+    "curah_hujan": 28.71,
+    "kecepatan_aliran": 1.19,
+    "status_baterai": 98.23,
+    "koordinat_lat": -0.509441,
+    "koordinat_lon": 117.174672
+  },
+  {
+    "id_sensor": "SEN-PRP-08",
+    "timestamp": "2025-10-13T14:10:11.851Z",
+    "ketinggian_air": 266.09,
+    "curah_hujan": 14.73,
+    "kecepatan_aliran": 1.2,
+    "status_baterai": 97.34,
+    "koordinat_lat": -0.497,
+    "koordinat_lon": 117.169
+  },
+  {
+    "id_sensor": "SEN-MHB-09",
+    "timestamp": "2025-10-13T14:10:11.851Z",
+    "ketinggian_air": 332.03,
+    "curah_hujan": 11.49,
+    "kecepatan_aliran": 2.31,
+    "status_baterai": 96.81,
+    "koordinat_lat": -0.529,
+    "koordinat_lon": 117.195
+  },
+  {
+    "id_sensor": "SEN-TNG-10",
+    "timestamp": "2025-10-13T14:10:11.851Z",
+    "ketinggian_air": 107.4,
+    "curah_hujan": 15.31,
+    "kecepatan_aliran": 1.89,
+    "status_baterai": 89.19,
+    "koordinat_lat": -0.398,
+    "koordinat_lon": 117.137
+  },
+  {
+    "id_sensor": "SEN-SMP-11",
+    "timestamp": "2025-10-13T14:10:11.851Z",
+    "ketinggian_air": 97.61,
+    "curah_hujan": 28.97,
+    "kecepatan_aliran": 0.81,
+    "status_baterai": 87.37,
+    "koordinat_lat": -0.518,
+    "koordinat_lon": 117.234
+  },
+  {
+    "id_sensor": "SEN-LPR-12",
+    "timestamp": "2025-10-13T14:10:11.851Z",
+    "ketinggian_air": 194.37,
+    "curah_hujan": 22.24,
+    "kecepatan_aliran": 1.67,
+    "status_baterai": 91.14,
+    "koordinat_lat": -0.475,
+    "koordinat_lon": 117.198
+  }
+]
